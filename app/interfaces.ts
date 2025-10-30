@@ -98,3 +98,21 @@ export interface CheckboxPaymentResult {
   };
   terminal_status?: number;
 }
+
+export interface Configuration {
+  host: string;
+  token: string;
+  clid: string;
+  secret: string;
+  interval: string;
+}
+
+export interface ServerData {
+  amount: number;
+}
+
+export interface ServerPolling {
+  isPolling: boolean;
+  data: ServerData | null;
+  updatedAt: number | null;
+}
